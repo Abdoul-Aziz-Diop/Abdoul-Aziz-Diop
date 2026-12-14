@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hello, I'm Abdoul Aziz Diop!
 
-<!--
-**Abdoul-Aziz-Diop/Abdoul-Aziz-Diop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Student | Web Developer | Networking Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student passionate about technology, programming, and innovation.
+
+### 🙋‍♂️ About Me
+
+- 🎓 Computer Science Student
+- 💻 Interested in Web Development
+- 🌐 Interested in Computer Networking
+- 🚀 Exploring new technologies
+- 🇸🇳 Based in Senegal
+
+### 🛠️ Technologies & Tools
+
+- HTML
+- CSS
+- JavaScript
+- PHP
+- C
+- Git & GitHub
+- WordPress
+
+### 🎯 My Goals
+
+- Improve my programming skills.
+- Build useful and innovative projects.
+- Develop my knowledge in networking.
+- Learn new programming languages and technologies.
+
+### 📂 My Projects
+
+Coming soon! Stay tuned for my upcoming projects.
+
+### 🤝 Let's Connect
+
+- GitHub: [@Abdoul-Aziz-Diop](https://github.com/Abdoul-Aziz-Diop)
+
+---
+
+⭐ Thanks for visiting my profile!
